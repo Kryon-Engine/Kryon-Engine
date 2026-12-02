@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "Kryon-Api",
+    "Kryon-Compiler",
+    "Kryon-Editor",
+    "Kryon-Testing",
+]
+
+[workspace.dependencies]
+kryon-api = { path = "Kryon-Api"}
+kryon-compiler = {path = "Kryon-Compiler" }
+wgpu = "24"
+winit = "0.30"
+pollster = "0.4"

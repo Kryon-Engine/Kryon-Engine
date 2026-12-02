@@ -1,0 +1,8 @@
+[package]
+name = "Kryon-Editor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+kryon-api.workspace = true
+kryon-compiler.workspace = true
